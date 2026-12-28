@@ -1,0 +1,114 @@
+.search-section {
+  position: relative;
+  z-index: 10;
+  margin-top: -3.25rem;
+  margin-bottom: 2rem;
+}
+
+.search-bar {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr auto;
+  align-items: center;
+  gap: 0.75rem;
+  background-color: var(--color-white);
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-hover);
+  border: 1px solid rgba(18, 61, 50, 0.08);
+}
+
+.search-bar__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+}
+
+.search-bar__field:focus-within {
+  background-color: var(--color-bg);
+}
+
+.search-bar__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-muted);
+}
+
+.search-bar__input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--color-text);
+  outline: none;
+}
+
+.search-bar__submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  height: 100%;
+  min-height: 52px;
+  padding: 0.85rem 1.5rem;
+  border-radius: var(--radius-md);
+  background-color: var(--color-cta);
+  color: var(--color-white);
+  font-weight: 600;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  transition: var(--transition);
+}
+
+.search-bar__submit:hover,
+.search-bar__submit:focus-visible {
+  background-color: var(--color-cta-hover);
+  transform: translateY(-1px);
+}
+
+.search-bar__status {
+  margin-top: 0.85rem;
+  padding: 0.65rem 1rem;
+  border-radius: var(--radius-sm);
+  background-color: rgba(168, 214, 109, 0.22);
+  color: var(--color-primary);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.search-bar__status.is-error {
+  background-color: rgba(244, 124, 56, 0.14);
+  color: #9e3d0b;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .search-section {
+    margin-top: 1.5rem;
+  }
+
+  .search-bar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .search-bar__submit {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .search-bar {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+  }
+}

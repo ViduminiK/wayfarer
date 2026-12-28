@@ -1,0 +1,81 @@
+/* WAYFARER Design System Tokens */
+:root {
+  /* Brand Colors */
+  --color-primary: #123D32;       /* Forest Green */
+  --color-accent: #A8D66D;        /* Adventure Lime */
+  --color-cta: #F47C38;           /* Adventure Orange */
+  --color-cta-hover: #e06a26;     /* Slightly darker orange for hover */
+  --color-bg: #F7F5EF;            /* Warm White */
+  --color-text: #252B28;          /* Charcoal */
+  --color-text-muted: #5A6560;    /* Softer charcoal for subtitles */
+  --color-white: #FFFFFF;         /* Cards & crisp contrast */
+
+  /* Typography */
+  --font-heading: 'Poppins', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-soft: 0 10px 30px rgba(18, 61, 50, 0.08);
+  --shadow-hover: 0 16px 40px rgba(18, 61, 50, 0.14);
+
+  /* Layout */
+  --container-max: 1200px;
+  --transition: all 0.25s ease;
+}
+
+/* CSS Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  line-height: 1.2;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+/* Reusable Container Utility */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
